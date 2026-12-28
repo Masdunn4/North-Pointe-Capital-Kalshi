@@ -1,5 +1,5 @@
 {
-  "cash": 273.48,
+  "cash": 290.15,
   "startCash": 200,
   "trades": [
     {
@@ -56762,10 +56762,10 @@
       "entryPrice": 0.72,
       "currentPrice": 0,
       "size": 12,
-      "pnl": 0,
-      "status": "open",
+      "pnl": 4.67,
+      "status": "win",
       "openedAt": "2026-12-27T20:49:19.118Z",
-      "closedAt": null,
+      "closedAt": "2026-12-28T17:41:16.276Z",
       "ticksOpen": 0,
       "conf": "low",
       "shortTerm": true,
@@ -56778,34 +56778,80 @@
       "entryScore": 4
     }
   ],
-  "positions": [
-    {
-      "id": 1798404559118.1494,
-      "ticker": "KXMVECROSSCATEGORY0-S20263KEQKOQKDYGVVSUD-LHXH3E3JX",
-      "market": "yes New Orleans,yes Carolina,yes Baltimore,yes Los Angeles C,yes New York J,yes Tampa Bay",
-      "category": "Unknown",
-      "agent": "Zara",
-      "side": "YES",
-      "entryPrice": 0.72,
-      "currentPrice": 0,
-      "size": 12,
-      "pnl": 0,
-      "status": "open",
-      "openedAt": "2026-12-27T20:49:19.118Z",
-      "closedAt": null,
-      "ticksOpen": 3,
-      "conf": "low",
-      "shortTerm": true,
-      "term": "short",
-      "expires": "2026-12-29T18:00:00Z",
-      "reasoning": "YES: 72¢",
-      "kellyFrac": "5.4",
-      "payoutMult": "1.39",
-      "expectedReturn": "-0.0",
-      "entryScore": 4
-    }
-  ],
+  "positions": [],
   "log": [
+    {
+      "t": "5:41:16 PM",
+      "who": "System",
+      "msg": "Portfolio: $290.15 · Realized P&L: +$90.15 · Trades: 2271",
+      "type": "lt-sys"
+    },
+    {
+      "t": "5:41:16 PM",
+      "who": "Knox",
+      "msg": "✓ WIN \"yes New Orleans,yes Carolina,y\" → +$4.67",
+      "type": "lt-trade"
+    },
+    {
+      "t": "5:41:16 PM",
+      "who": "Knox",
+      "msg": "[PAPER SETTLE] KXMVECROSSCATEGORY0-S20263KEQKOQKDYGVVSUD-LHXH3E3JX tick:4 → WIN ✓ (winP:75%)",
+      "type": "lt-trade"
+    },
+    {
+      "t": "5:41:15 PM",
+      "who": "Knox",
+      "msg": "Checking 1 position(s) for settlement...",
+      "type": ""
+    },
+    {
+      "t": "5:41:15 PM",
+      "who": "Axel",
+      "msg": "Exposure: 6% · Cash: $273.48",
+      "type": ""
+    },
+    {
+      "t": "5:41:15 PM",
+      "who": "Nova",
+      "msg": "Diversified: 0 short (0%) · 0 long — target 70% short",
+      "type": ""
+    },
+    {
+      "t": "5:41:15 PM",
+      "who": "Flash",
+      "msg": "0 short · 0 long · YES:0 NO:0 (49 killed)",
+      "type": ""
+    },
+    {
+      "t": "5:41:15 PM",
+      "who": "Rex",
+      "msg": "Kalshi returned 410: {\"error\":{\"code\":\"read_endpoint_moved\",\"message\":\"Use https://external-api-read.demo.kalshi.co with ",
+      "type": "lt-warn"
+    },
+    {
+      "t": "5:41:15 PM",
+      "who": "Rex",
+      "msg": "Scanning Kalshi demo markets...",
+      "type": ""
+    },
+    {
+      "t": "5:41:15 PM",
+      "who": "Nova",
+      "msg": "Finnhub: 8 prices — BTC $$48,617 SPY $$737.38",
+      "type": "lt-info"
+    },
+    {
+      "t": "5:41:14 PM",
+      "who": "Auth",
+      "msg": "✗ No session — orders may be rejected (check KALSHI_EMAIL/KALSHI_PASS secrets)",
+      "type": "lt-warn"
+    },
+    {
+      "t": "5:41:13 PM",
+      "who": "System",
+      "msg": "═══ TICK #2002 — North Pointe Capital ═══",
+      "type": "lt-sys"
+    },
     {
       "t": "7:03:32 AM",
       "who": "System",
@@ -57933,78 +57979,6 @@
       "who": "Zara",
       "msg": "Order rejected (404): \"404 page not found\"",
       "type": "lt-warn"
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Zara",
-      "msg": "Order rejected (404): \"404 page not found\"",
-      "type": "lt-warn"
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Axel",
-      "msg": "PRE-TRADE: NO \"Will USD/TRY be above 51.710\" · $2.00 · win 96% · profit if win: +$0.02",
-      "type": "lt-kelly"
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Axel",
-      "msg": "PRE-TRADE: NO \"Will USD/TRY be above 51.720\" · $2.00 · win 96% · profit if win: +$0.02",
-      "type": "lt-kelly"
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Axel",
-      "msg": "PRE-TRADE: NO \"Demo BTC at or above 49459.8\" · $2.00 · win 96% · profit if win: +$0.02",
-      "type": "lt-kelly"
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Axel",
-      "msg": "Exposure: 0% · Cash: $281.84",
-      "type": ""
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Nova",
-      "msg": "Diversified: 3 short (100%) · 0 long — target 70% short",
-      "type": ""
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Flash",
-      "msg": "3 short · 0 long · YES:0 NO:3 (2 killed)",
-      "type": ""
-    },
-    {
-      "t": "7:05:30 PM",
-      "who": "Rex",
-      "msg": "Got 100 REAL live markets",
-      "type": "lt-info"
-    },
-    {
-      "t": "7:05:29 PM",
-      "who": "Rex",
-      "msg": "Scanning Kalshi demo markets...",
-      "type": ""
-    },
-    {
-      "t": "7:05:29 PM",
-      "who": "Nova",
-      "msg": "Finnhub: 8 prices — BTC $$49,458 SPY $$740.27",
-      "type": "lt-info"
-    },
-    {
-      "t": "7:05:28 PM",
-      "who": "Auth",
-      "msg": "✗ No session — orders may be rejected (check KALSHI_EMAIL/KALSHI_PASS secrets)",
-      "type": "lt-warn"
-    },
-    {
-      "t": "7:05:28 PM",
-      "who": "System",
-      "msg": "═══ TICK #1989 — North Pointe Capital ═══",
-      "type": "lt-sys"
     }
   ],
   "markets": [
@@ -64849,47 +64823,47 @@
   ],
   "prices": {
     "SPY": {
-      "c": 740.23,
-      "pc": 734.44,
-      "pct": 0.7883557540438924
+      "c": 737.38,
+      "pc": 740.23,
+      "pct": -0.385015468165303
     },
     "QQQ": {
-      "c": 680.84,
-      "pc": 677.26,
-      "pct": 0.5286005374597704
+      "c": 675.89,
+      "pc": 680.84,
+      "pct": -0.7270430644498039
     },
     "GLD": {
-      "c": 332.44,
-      "pc": 331.31,
-      "pct": 0.34107029670097355
+      "c": 328.58,
+      "pc": 332.44,
+      "pct": -1.1611117795692496
     },
     "AAPL": {
-      "c": 345.67,
-      "pc": 342.43,
-      "pct": 0.9461787810647458
+      "c": 344.63,
+      "pc": 345.67,
+      "pct": -0.30086498683716273
     },
     "USO": {
-      "c": 136.02,
-      "pc": 137.47,
-      "pct": -1.054775587400879
+      "c": 134.42,
+      "pc": 136.02,
+      "pct": -1.1762976032936499
     },
     "BINANCE:BTCUSDT": {
-      "c": 48402.75,
-      "pc": 49406.32,
-      "pct": -2.0312583491342804
+      "c": 48617.31,
+      "pc": 49960.4,
+      "pct": -2.6883091408395523
     },
     "BINANCE:ETHUSDT": {
-      "c": 1548.55,
-      "pc": 1584.98,
-      "pct": -2.298451715479064
+      "c": 1545.01,
+      "pc": 1599.35,
+      "pct": -3.3976302873042123
     },
     "BINANCE:SOLUSDT": {
-      "c": 58.98,
-      "pc": 60.18,
-      "pct": -1.9940179461615204
+      "c": 59.07,
+      "pc": 60.63,
+      "pct": -2.572983671449781
     }
   },
-  "tick": 2001,
+  "tick": 2002,
   "totalScanned": 199600,
   "learnData": {
     "Unknown|NO|long": {
@@ -64897,8 +64871,8 @@
       "total": 154
     },
     "Unknown|YES|short": {
-      "wins": 111,
-      "total": 129
+      "wins": 112,
+      "total": 130
     },
     "Unknown|NO|short": {
       "wins": 1855,
@@ -64915,7 +64889,7 @@
     "Unknown|NO|short": 1.4,
     "Unknown|YES|long": 1.4
   },
-  "learnTotal": 2270,
-  "lastRun": "2026-12-28T07:03:30.497Z",
+  "learnTotal": 2271,
+  "lastRun": "2026-12-28T17:41:13.905Z",
   "created": "2026-06-14T00:00:00.000Z"
 }
