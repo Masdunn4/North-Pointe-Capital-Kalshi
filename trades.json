@@ -56781,6 +56781,72 @@
   "positions": [],
   "log": [
     {
+      "t": "4:32:16 AM",
+      "who": "System",
+      "msg": "Portfolio: $290.15 · Realized P&L: +$90.15 · Trades: 2271",
+      "type": "lt-sys"
+    },
+    {
+      "t": "4:32:16 AM",
+      "who": "Knox",
+      "msg": "All 0 positions pending real Kalshi settlement",
+      "type": ""
+    },
+    {
+      "t": "4:32:16 AM",
+      "who": "Knox",
+      "msg": "Checking 0 position(s) for settlement...",
+      "type": ""
+    },
+    {
+      "t": "4:32:16 AM",
+      "who": "Axel",
+      "msg": "Exposure: 0% · Cash: $290.15",
+      "type": ""
+    },
+    {
+      "t": "4:32:16 AM",
+      "who": "Nova",
+      "msg": "Diversified: 0 short (0%) · 0 long — target 70% short",
+      "type": ""
+    },
+    {
+      "t": "4:32:16 AM",
+      "who": "Flash",
+      "msg": "0 short · 0 long · YES:0 NO:0 (53 killed)",
+      "type": ""
+    },
+    {
+      "t": "4:32:16 AM",
+      "who": "Rex",
+      "msg": "Kalshi returned 410: {\"error\":{\"code\":\"read_endpoint_moved\",\"message\":\"Use https://external-api-read.demo.kalshi.co with ",
+      "type": "lt-warn"
+    },
+    {
+      "t": "4:32:15 AM",
+      "who": "Rex",
+      "msg": "Scanning Kalshi demo markets...",
+      "type": ""
+    },
+    {
+      "t": "4:32:15 AM",
+      "who": "Nova",
+      "msg": "Finnhub: 8 prices — BTC $$49,215 SPY $$723.41",
+      "type": "lt-info"
+    },
+    {
+      "t": "4:32:14 AM",
+      "who": "Auth",
+      "msg": "✗ No session — orders may be rejected (check KALSHI_EMAIL/KALSHI_PASS secrets)",
+      "type": "lt-warn"
+    },
+    {
+      "t": "4:32:14 AM",
+      "who": "System",
+      "msg": "═══ TICK #2015 — North Pointe Capital ═══",
+      "type": "lt-sys"
+    },
+    {
       "t": "11:55:53 PM",
       "who": "System",
       "msg": "Portfolio: $290.15 · Realized P&L: +$90.15 · Trades: 2271",
@@ -57913,72 +57979,6 @@
       "who": "Knox",
       "msg": "All 1 positions pending real Kalshi settlement",
       "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Knox",
-      "msg": "KXDEMOFUTHOURLY-26DEC27H00-UP [short] tick:4 · waiting · settle chance:30%",
-      "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Knox",
-      "msg": "KXDEMOFUTHOURLY-26DEC27H00-UP open · mark 0¢ · ~expired left",
-      "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Knox",
-      "msg": "Checking 1 position(s) for settlement...",
-      "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Axel",
-      "msg": "Exposure: 6% · Cash: $269.90",
-      "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Nova",
-      "msg": "Diversified: 0 short (0%) · 0 long — target 70% short",
-      "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Flash",
-      "msg": "0 short · 0 long · YES:0 NO:0 (2 killed)",
-      "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Rex",
-      "msg": "Got 100 REAL live markets",
-      "type": "lt-info"
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Rex",
-      "msg": "Scanning Kalshi demo markets...",
-      "type": ""
-    },
-    {
-      "t": "4:24:01 PM",
-      "who": "Nova",
-      "msg": "Finnhub: 8 prices — BTC $$49,946 SPY $$740.23",
-      "type": "lt-info"
-    },
-    {
-      "t": "4:23:59 PM",
-      "who": "Auth",
-      "msg": "✗ No session — orders may be rejected (check KALSHI_EMAIL/KALSHI_PASS secrets)",
-      "type": "lt-warn"
-    },
-    {
-      "t": "4:23:59 PM",
-      "who": "System",
-      "msg": "═══ TICK #1998 — North Pointe Capital ═══",
-      "type": "lt-sys"
     }
   ],
   "markets": [
@@ -64848,22 +64848,22 @@
       "pct": 4.55836083186248
     },
     "BINANCE:BTCUSDT": {
-      "c": 49414.45,
-      "pc": 49966.79,
-      "pct": -1.105414216122356
+      "c": 49215.04,
+      "pc": 51167.3,
+      "pct": -3.8154446296755977
     },
     "BINANCE:ETHUSDT": {
-      "c": 1600.08,
-      "pc": 1594.15,
-      "pct": 0.3719850704136898
+      "c": 1592.24,
+      "pc": 1644.43,
+      "pct": -3.1737440936981236
     },
     "BINANCE:SOLUSDT": {
-      "c": 59.85,
-      "pc": 60.37,
-      "pct": -0.8613549776378931
+      "c": 59.92,
+      "pc": 61.17,
+      "pct": -2.0434853686447605
     }
   },
-  "tick": 2014,
+  "tick": 2015,
   "totalScanned": 199600,
   "learnData": {
     "Unknown|NO|long": {
@@ -64890,6 +64890,6 @@
     "Unknown|YES|long": 1.4
   },
   "learnTotal": 2271,
-  "lastRun": "2026-12-31T23:55:52.121Z",
+  "lastRun": "2027-01-01T04:32:14.327Z",
   "created": "2026-06-14T00:00:00.000Z"
 }
